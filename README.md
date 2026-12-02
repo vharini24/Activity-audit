@@ -50,7 +50,8 @@ To identify storage assets in **AWS S3 and Microsoft Azure Blob Storage**, ident
 
 ### Screenshot – S3 Bucket Overview
 
-![AWS S3 Bucket Overview](screenshots/s3-bucket-overview.png)
+<img width="1507" height="721" alt="image" src="https://github.com/user-attachments/assets/ef3bbf37-c339-4302-abdd-0bc1ed05c90f" />
+
 
 ## Step 3: Check Block Public Access
 
@@ -65,8 +66,11 @@ To identify storage assets in **AWS S3 and Microsoft Azure Blob Storage**, ident
 - OFF → Potential public-access risk.
 
 **Screenshot:** Block Public Access settings.
+- ON → Secure configuration.
+<img width="1489" height="518" alt="image" src="https://github.com/user-attachments/assets/4ee63a99-46f9-46f7-8619-f829bd4c8525" />
 
-<!-- Add your Block Public Access screenshot here -->
+- OFF → Potential public-access risk.
+  <img width="1490" height="516" alt="image" src="https://github.com/user-attachments/assets/683f9662-8115-4d5b-aa6c-efe77a19f20f" />
 
 ## Step 4: Check Bucket Versioning
 
@@ -75,6 +79,7 @@ To identify storage assets in **AWS S3 and Microsoft Azure Blob Storage**, ident
 3. Record whether it is:
    - Enabled
    - Disabled
+   It is disabled
 
 **Security Purpose**
 
@@ -82,7 +87,8 @@ Versioning helps recover previous versions of objects after accidental deletion 
 
 **Screenshot:** Bucket Versioning.
 
-<!-- Add your Bucket Versioning screenshot here -->
+
+
 
 ## Step 5: Check Default Encryption
 
@@ -102,7 +108,8 @@ Encryption protects stored data from unauthorized disclosure.
 
 **Screenshot:** Default Encryption.
 
-<!-- Add your Default Encryption screenshot here -->
+<img width="934" height="264" alt="image" src="https://github.com/user-attachments/assets/99c0cf32-12f3-4565-bdf3-cf1dcc1fbc10" />
+
 
 ## Step 6: Check Bucket Policy
 
@@ -115,11 +122,14 @@ Encryption protects stored data from unauthorized disclosure.
 - Policy exists
 - No policy
 
+No policy exists
+
 **Note:** A missing bucket policy is **not automatically a vulnerability**. Access may be controlled through IAM and other AWS security mechanisms.
 
 **Screenshot:** Bucket Policy section.
 
-<!-- Add your Bucket Policy screenshot here -->
+<img width="1270" height="568" alt="image" src="https://github.com/user-attachments/assets/e192a84f-3885-45f0-805c-63da7fcec6c3" />
+
 
 ## Step 7: Check Object Ownership and ACL
 
@@ -138,7 +148,8 @@ This means:
 
 **Screenshot:** Object Ownership.
 
-<!-- Add your Object Ownership screenshot here -->
+<img width="1148" height="143" alt="image" src="https://github.com/user-attachments/assets/b39679c3-ecf5-463a-93a2-7590f3414e8e" />
+
 
 ## Step 8: Check Server Access Logging
 
@@ -154,7 +165,8 @@ Logging helps investigate suspicious or unauthorized access to the bucket.
 
 **Screenshot:** Server Access Logging.
 
-<!-- Add your Server Access Logging screenshot here -->
+<img width="886" height="120" alt="image" src="https://github.com/user-attachments/assets/382baca3-7450-46db-b3fa-eec34ff95cf9" />
+
 
 ---
 
